@@ -1,0 +1,8 @@
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\bin\Debug\teljesiskolairiport.csv
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe.config
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.exe
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\bin\Debug\ConsoleApp.pdb
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.exe
+C:\Users\Bálint\Desktop\Diak nyilvantartas\ConsoleApp\ConsoleApp\obj\Debug\ConsoleApp.pdb

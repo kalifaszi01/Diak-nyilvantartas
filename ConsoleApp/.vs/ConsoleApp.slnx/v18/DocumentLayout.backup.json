@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\b\u00E1lint\\desktop\\diak nyilvantartas\\consoleapp\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\b\u00E1lint\\desktop\\diak nyilvantartas\\consoleapp\\consoleapp\\csvolvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\csvolvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\b\u00E1lint\\desktop\\diak nyilvantartas\\consoleapp\\consoleapp\\jegy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D9D9B3-095B-4D97-AADF-C69C07B70199}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\jegy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Jegy.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Jegy.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Jegy.cs",
+              "ToolTip": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Jegy.cs",
+              "RelativeToolTip": "ConsoleApp\\Jegy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T12:25:38.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Csvolvas.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Csvolvas.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Csvolvas.cs",
+              "ToolTip": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Csvolvas.cs",
+              "RelativeToolTip": "ConsoleApp\\Csvolvas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T12:23:47.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\B\u00E1lint\\Desktop\\Diak nyilvantartas\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:32:44.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
